@@ -4,10 +4,10 @@
 [about]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 # Schema
-* [Logique][logique]
+* [Logique][link]
 * [Prototype][prototype]
 
-[logique]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-logique
+[link]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-logique
 [prototype]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-prototype
 
 
@@ -86,6 +86,6 @@
 # Conclusion
 * [Repartitions des taches][#]
 * [Conclusion personnels][#]
-* [Sources][#]
+* [Sources][sources]
 
-[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[sources]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/sources
