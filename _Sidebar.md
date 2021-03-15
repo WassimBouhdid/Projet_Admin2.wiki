@@ -4,20 +4,26 @@
 [about]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 # Schema
-* [Logique][#]
-* [prototype][#]
+* [Logique][logique]
+* [Prototype][prototype]
 
-[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[logique]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-logique
+[prototype]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-prototype
 
 
 # DNS
-* [Installation][#]
-* [Configuration Resolver][#]
-* [Configuration SOA (interne)][#]
-* [Configuration SOA (externe)][#]
-* [Tests][#]
+* [Installation][inst]
+* [Configuration Resolver][confres]
+* [Configuration SOA (interne)][soaINTERN]
+* [Configuration SOA (externe)][soaEXTERN]
+* [Troubleshooting][test]
 
-[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[soaEXTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[test]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+
 
 
 # Database
@@ -28,6 +34,11 @@
 * [Troubleshooting][#]
 * [Security][#]
 
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 
