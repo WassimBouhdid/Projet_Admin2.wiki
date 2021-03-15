@@ -1,8 +1,9 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# DNS
+* [Installation][#]
+* [Configuration Resolver][#]
+* [Configuration SOA (interne)][#]
+* [Configuration SOA (externe)][#]
+* [Tests][#]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
