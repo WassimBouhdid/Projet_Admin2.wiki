@@ -18,7 +18,7 @@
 * [Configuration SOA (externe)][soaEXTERN]
 * [Troubleshooting][test]
 
-[inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Installation-DNS
 [confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaEXTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
