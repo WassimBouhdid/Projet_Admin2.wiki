@@ -1,1 +1,1 @@
-![Schema logique admin](https://github.com/WassimBouhdid/Projet_Admin2/blob/main/Schema/Schema_Logique_admin.png)
+![Schema logique admin](https://github.com/WassimBouhdid/Projet_Admin2/blob/main/Schema/Schema_Logique_admin%202.0.png)
