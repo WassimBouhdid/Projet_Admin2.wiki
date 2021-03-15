@@ -3,6 +3,12 @@
 
 [about]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
+# Schema
+* [Logique][#]
+* [prototype][#]
+
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+
 
 # DNS
 * [Installation][#]
