@@ -13,11 +13,34 @@ Welcome to the Projet_Admin2 wiki!
 * **Inconvenients**
 1. Pas possible de l'utiliser comme SOA
 2. Crée en 2001 (ancien)
+3. Ne fonctionne pas sur windows
 
 ### MaraDns
 * **Avantages**
-
+1. Bonne securitée
+2. open source
+3. facile a utiliser
 * **Inconvenients**
+1. Nessecite un redemarage quand on fait des changements
+2. Ne fonctionne que partiallement sur windows
+
+### Bind (9)
+* **Avantages**
+1. Documentation extensive
+2. Compatible avec tout les OS
+3. Enormement utiliser
+4. Tres stable
+5. Facile a implementer
+6. Permet d'etre un resolver ou un SOA
+7. open source
+8. supporte IPV6
+9. Couvre toutes les fonctionalites DNS basic
+* **Inconvenients**
+1. Ancien (2000)
+2. Nessecite un redemarage apres un changement de config
+3. Pas d'APIs
+4. Pas d'integration CI/CD
+5. Functionnalites de routage de traffic pas optimal
 
 
 ## WEB
