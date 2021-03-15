@@ -24,7 +24,7 @@ Welcome to the Projet_Admin2 wiki!
 1. Nessecite un redemarage quand on fait des changements
 2. Ne fonctionne que partiallement sur windows
 
-### Bind (9)
+### Bind (9) [CHOIX]
 * **Avantages**
 1. Documentation extensive
 2. Compatible avec tout les OS
