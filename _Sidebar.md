@@ -1,3 +1,5 @@
+# Home
+
 # DNS
 * [Installation][#]
 * [Configuration Resolver][#]
