@@ -1,7 +1,10 @@
 # Home
 * [About][about]
+* [Problemes rencontrées][problem]
 
 [about]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[problem]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Probl%C3%A8mes-rencontr%C3%A9es
+
 
 # Schema
 * [Logique][link]
