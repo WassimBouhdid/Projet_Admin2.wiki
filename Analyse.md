@@ -1,6 +1,6 @@
 Welcome to the Projet_Admin2 wiki!
 
-# Analyse:
+# Analyse des divers services:
 
 ## DNS
 
@@ -44,10 +44,45 @@ Welcome to the Projet_Admin2 wiki!
 
 
 ## WEB
-lorem ipsum
+### Apache [CHOIX]
+* **Avantages**
 
-## MAIL
-lorem ipsum
+* **Inconvenients**
+
+### Nginx [CHOIX]
+* **Avantages**
+
+* **Inconvenients**
+
+
+## Mail
+### [SMTP] Exim [CHOIX]
+* **Avantages**
+1. Tres bonnes performances
+2. Grande documentation
+3. Le plus utilisé
+4. Supporte MySQL de base
+5. 3 systemes de logs pour prevenir le spam
+6. open source
+* **Inconvenients**
+
+### [SMTP] Postfix
+* **Avantages**
+1. Junk mail control
+2. support DB
+3. Bonne documentation
+4. Bonne performances
+* **Inconvenients**
+
+### [IMAP/POP] Dovecot
+* **Avantages**
+
+* **Inconvenients**
+
+### [IMAP] UW IMAP
+* **Avantages**
+
+* **Inconvenients**
 
 ## VOIP
 
