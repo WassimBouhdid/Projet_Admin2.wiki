@@ -10,61 +10,61 @@ Welcome to the Projet_Admin2 wiki!
 2. un seul fichier pour toute les config
 3. open source
 4. beaucoup de documentation
-* **Inconvenients**
+* **Inconvénients**
 1. Pas possible de l'utiliser comme SOA
 2. Crée en 2001 (ancien)
 3. Ne fonctionne pas sur windows
 
 ### MaraDns
 * **Avantages**
-1. Bonne securitée
+1. Bonne sécurité
 2. open source
 3. facile a utiliser
-* **Inconvenients**
-1. Nessecite un redemarage quand on fait des changements
-2. Ne fonctionne que partiallement sur windows
+* **Inconvénients**
+1. Nécessite un redémarrage quand on fait des changements
+2. Ne fonctionne que partiellement sur windows
 
 ### Bind (9) [CHOIX]
 * **Avantages**
 1. Documentation extensive
 2. Compatible avec tout les OS
-3. Enormement utiliser
-4. Tres stable
-5. Facile a implementer
-6. Permet d'etre un resolver ou un SOA
+3. Énormément utiliser
+4. Très stable
+5. Facile à implémenter
+6. Permet d'être un résolveur ou un SOA
 7. open source
 8. supporte IPV6
-9. Couvre toutes les fonctionalites DNS basic
-* **Inconvenients**
+9. Couvre toutes les fonctionnalités DNS basic
+* **Inconvénients**
 1. Ancien (2000)
-2. Nessecite un redemarage apres un changement de config
+2. Nécessite un redémarrage après un changement de config
 3. Pas d'APIs
-4. Pas d'integration CI/CD
-5. Functionnalites de routage de traffic pas optimal
+4. Pas d'intégration CI/CD
+5. Fonctionnalités de routage de trafic pas optimal
 
 
 ## WEB
 ### Apache [CHOIX]
 * **Avantages**
 
-* **Inconvenients**
+* **Inconvénients**
 
 ### Nginx [CHOIX]
 * **Avantages**
 
-* **Inconvenients**
+* **Inconvénients**
 
 
 ## Mail
 ### [SMTP] Exim [CHOIX]
 * **Avantages**
-1. Tres bonnes performances
+1. Très bonnes performances
 2. Grande documentation
 3. Le plus utilisé
 4. Supporte MySQL de base
-5. 3 systemes de logs pour prevenir le spam
+5. 3 systèmes de logs pour prévenir le spam
 6. open source
-* **Inconvenients**
+* **Inconvénients**
 
 ### [SMTP] Postfix
 * **Avantages**
@@ -72,17 +72,17 @@ Welcome to the Projet_Admin2 wiki!
 2. support DB
 3. Bonne documentation
 4. Bonne performances
-* **Inconvenients**
+* **Inconvénients**
 
 ### [IMAP/POP] Dovecot
 * **Avantages**
 
-* **Inconvenients**
+* **Inconvénients**
 
 ### [IMAP] UW IMAP
 * **Avantages**
 
-* **Inconvenients**
+* **Inconvénients**
 
 ## VOIP
 
