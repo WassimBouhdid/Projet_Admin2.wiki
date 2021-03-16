@@ -1,5 +1,5 @@
 # Home
-* [About][about]
+* [Analyse][about]
 * [Problemes rencontrées][problem]
 
 [about]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
