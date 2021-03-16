@@ -1,12 +1,12 @@
 # Home
 * [Analyse][about]
-* [Problemes rencontrées][problem]
+* [Problèmes rencontrés][problem]
 
 [about]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [problem]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Probl%C3%A8mes-rencontr%C3%A9es
 
 
-# Schema
+# Schéma
 * [Logique][link]
 * [Prototype][prototype]
 
@@ -16,7 +16,7 @@
 
 # DNS
 * [Installation][inst]
-* [Configuration Resolver][confres]
+* [Configuration Résolveur][confres]
 * [Configuration SOA (interne)][soaINTERN]
 * [Configuration SOA (externe)][soaEXTERN]
 * [Troubleshooting][test]
@@ -87,7 +87,7 @@
 
 
 # Conclusion
-* [Repartitions des taches][#]
+* [Répartitions des taches][#]
 * [Conclusion personnels][#]
 * [Sources][sources]
 
