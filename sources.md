@@ -1,11 +1,14 @@
 ## DNS:
 * Comparison of DNS server software (Wikipédia - 15 Mai 2021) :
+
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 
 * How OpenDNS, PowerDNS and MaraDNS remained unaffected by the DNS cache poisoning vulnerability , Zdnet (Dancho Danchev - 25 Juillet 2008)  :
+
 https://www.zdnet.com/article/how-opendns-powerdns-and-maradns-remained-unaffected-by-the-dns-cache-poisoning-vulnerability/
 
 * BIND DNS: Pros, Cons and Alternatives, NS1: 
+
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
 ## WEB:
