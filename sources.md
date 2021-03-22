@@ -21,11 +21,14 @@ https://linuxhint.com/best_open_source_web_servers_linux/
 * Setting Up and Configuring a Linux Mail Server, Plesk (Elvis Plesky - Decembre 15, 2019)
 https://www.plesk.com/blog/various/setting-up-and-configuring-a-linux-mail-server/
 
-* Comparison of mail serve:rs, Wikipédia
+* Comparison of mail servers, Wikipédia
 https://en.wikipedia.org/wiki/Comparison_of_mail_serve:rs
 
 * Top 20 Best Linux Mail Server Software and Solutions, Ubuntupit (Mehedi Hasan)
 https://www.ubuntupit.com/best-linux-mail-server-software-and-solutions/
 
+* How to Easily Set Up a Mail Server on Debian 10 Buster with iRedMail, LinuxBabe (Xiao Guoan - March 5, 2021)
+
 https://www.linuxbabe.com/mail-server/debian-10-buster-iredmail-email-server
+* Install a Complete Mail Server with Postfix and Webmail in Debian 9, techmint(Matei Cezar - October 10, 2017)
 https://www.tecmint.com/install-postfix-mail-server-with-webmail-in-debian/
