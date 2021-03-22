@@ -1,14 +1,11 @@
 ## DNS:
-* Comparison of DNS server software (Wikipédia - 15 Mai 2021) :
-
+* Comparison of DNS server software (Wikipédia - 15 Mai 2021) 
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 
-* How OpenDNS, PowerDNS and MaraDNS remained unaffected by the DNS cache poisoning vulnerability , Zdnet (Dancho Danchev - 25 Juillet 2008)  :
-
+* How OpenDNS, PowerDNS and MaraDNS remained unaffected by the DNS cache poisoning vulnerability , Zdnet (Dancho Danchev - 25 Juillet 2008) 
 https://www.zdnet.com/article/how-opendns-powerdns-and-maradns-remained-unaffected-by-the-dns-cache-poisoning-vulnerability/
 
-* BIND DNS: Pros, Cons and Alternatives, NS1: 
-
+* BIND DNS: Pros, Cons and Alternatives, NS1
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
 ## WEB:
@@ -20,8 +17,15 @@ https://kinsta.com/blog/nginx-vs-apache/
 https://linuxhint.com/best_open_source_web_servers_linux/
 
 ## MAIL:
+
+* Setting Up and Configuring a Linux Mail Server, Plesk (Elvis Plesky - Decembre 15, 2019)
 https://www.plesk.com/blog/various/setting-up-and-configuring-a-linux-mail-server/
+
+* Comparison of mail serve:rs, Wikipédia
 https://en.wikipedia.org/wiki/Comparison_of_mail_serve:rs
+
+* Top 20 Best Linux Mail Server Software and Solutions, Ubuntupit (Mehedi Hasan)
 https://www.ubuntupit.com/best-linux-mail-server-software-and-solutions/
+
 https://www.linuxbabe.com/mail-server/debian-10-buster-iredmail-email-server
 https://www.tecmint.com/install-postfix-mail-server-with-webmail-in-debian/
