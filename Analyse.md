@@ -100,9 +100,10 @@ Welcome to the Projet_Admin2 wiki!
 * **Avantages**
 1. Documentation extensive
 2. permet d'indexer les mails
+3. Bonne compatibilité avec postfix
 
 * **Inconvénients**
-
+1. Pas de support pour STMPUTF8 (mais inutile dans notre cas)
 ### [IMAP] UW IMAP
 * **Avantages**
 
