@@ -1,1 +1,1 @@
-![Schema logique admin](https://github.com/WassimBouhdid/Projet_Admin2/blob/main/Schema/Schema_Logique_admin%202.0.png)
+![](https://lucid.app/lucidchart/8dbb0680-f28a-4595-83b7-4900dc201329/edit?shared=true&page=0_0#)![Schema logique admin](https://github.com/WassimBouhdid/Projet_Admin2/blob/main/Schema/Schema_Logique_admin%202.0.png)
