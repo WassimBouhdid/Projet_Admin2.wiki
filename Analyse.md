@@ -65,6 +65,7 @@ Welcome to the Projet_Admin2 wiki!
 5. 3 systèmes de logs pour prévenir le spam
 6. open source
 * **Inconvénients**
+1. plus complex
 
 ### [SMTP] Postfix
 * **Avantages**
@@ -73,9 +74,12 @@ Welcome to the Projet_Admin2 wiki!
 3. Bonne documentation
 4. Bonne performances
 * **Inconvénients**
+1. tres complex (surtout installer et configurer la base)
 
-### [IMAP/POP] Dovecot
+### [IMAP/POP] Dovecot [CHOIX]
 * **Avantages**
+1. Documentation extensive
+2. permet d'indexer les mails
 
 * **Inconvénients**
 
@@ -86,5 +90,5 @@ Welcome to the Projet_Admin2 wiki!
 
 ## VOIP
 
-Asterisk
-
+### Asterisk [CHOIX]
+numero un mondial, enorme documentation, facile a implementer, stable et rapide 
