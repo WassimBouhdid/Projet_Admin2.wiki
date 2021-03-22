@@ -7,28 +7,28 @@ Welcome to the Projet_Admin2 wiki!
 ### Dnsmasq
 * **Avantages**
 1. simplicité de configuration
-2. un seul fichier pour toute les config
+2. un seul fichier pour toutes les configurations
 3. open source
 4. beaucoup de documentation
 * **Inconvénients**
 1. Pas possible de l'utiliser comme SOA
 2. Crée en 2001 (ancien)
-3. Ne fonctionne pas sur windows
+3. Ne fonctionne pas sur Windows
 
 ### MaraDns
 * **Avantages**
 1. Bonne sécurité
 2. open source
-3. facile a utiliser
+3. facile à utiliser
 * **Inconvénients**
 1. Nécessite un redémarrage quand on fait des changements
-2. Ne fonctionne que partiellement sur windows
+2. Ne fonctionne que partiellement sur Windows
 
 ### Bind (9) [CHOIX]
 * **Avantages**
 1. Documentation extensive
-2. Compatible avec tout les OS
-3. Énormément utiliser
+2. Compatible avec tous les OS
+3. Énormément utilisé
 4. Très stable
 5. Facile à implémenter
 6. Permet d'être un résolveur ou un SOA
@@ -37,7 +37,7 @@ Welcome to the Projet_Admin2 wiki!
 9. Couvre toutes les fonctionnalités DNS basic
 * **Inconvénients**
 1. Ancien (2000)
-2. Nécessite un redémarrage après un changement de config
+2. Nécessite un redémarrage après un changement de configurtion
 3. Pas d'APIs
 4. Pas d'intégration CI/CD
 5. Fonctionnalités de routage de trafic pas optimal
@@ -48,22 +48,23 @@ Welcome to the Projet_Admin2 wiki!
 * **Avantages**
 1. gratuit et open-source
 2. très puissant 
-3. facilement    configurable    même pour des configuration complexe
+3. facilement configurable même pour des configuration complexe
 4. très bonne documentation
 * **Inconvénients**
-1. gestion  des  requêtes  sur base   de   processus   :   1 thread par requête  
+1. gestion des requêtes sur base de processus : 1 thread par requête  
 2. grosse utilisation des ressources système 
 
 ### Nginx [CHOIX]
 * **Avantages**
 1. gratuit et open-source
-2. faible   utilisation   des   ressource système (ram/cpu)
+2. faible utilisation des ressource système (ram/cpu)
 3. facilement configurable
 4. rapide et évolutif
 5. cache et load-balancing
-6. gestion   des   requêtes   sur   base d’événements ●bonne documentation
+6. gestion des requêtes sur base d’événements 
+7. bonne documentation
 * **Inconvénients**
-1. nécessite    des    modules supplémentaire pour certaines    fonctionnalités plus complexe
+1. nécessite des modules supplémentaires pour certaines fonctionnalités plus complexes
 
 ### Lighttpd
 * **avantages ** *
@@ -85,7 +86,7 @@ Welcome to the Projet_Admin2 wiki!
 5. 3 systèmes de logs pour prévenir le spam
 6. open source
 * **Inconvénients**
-1. plus complex
+1. plus complexe
 
 ### [SMTP] Postfix
 * **Avantages**
@@ -94,7 +95,7 @@ Welcome to the Projet_Admin2 wiki!
 3. Bonne documentation
 4. Bonne performances
 * **Inconvénients**
-1. tres complex (surtout installer et configurer la base)
+1. très complexe (surtout installer et configurer la base)
 
 ### [IMAP/POP] Dovecot [CHOIX]
 * **Avantages**
@@ -104,6 +105,7 @@ Welcome to the Projet_Admin2 wiki!
 
 * **Inconvénients**
 1. Pas de support pour STMPUTF8 (mais inutile dans notre cas)
+
 ### [IMAP] UW IMAP
 * **Avantages**
 
@@ -112,4 +114,4 @@ Welcome to the Projet_Admin2 wiki!
 ## VOIP
 
 ### Asterisk [CHOIX]
-numero un mondial, enorme documentation, facile a implementer, stable et rapide 
+numéro un mondial, énorme documentation, facile à implémenter, stable et rapide 
