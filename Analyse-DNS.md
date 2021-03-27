@@ -1,0 +1,47 @@
+Welcome to the Projet_Admin2 wiki!
+
+# Analyse des divers services:
+
+## DNS
+
+### Dnsmasq
+* **Avantages**
+1. simplicité de configuration
+2. un seul fichier pour toutes les configurations
+3. open source
+4. beaucoup de documentation
+* **Inconvénients**
+1. Pas possible de l'utiliser comme SOA
+2. Crée en 2001 (ancien)
+3. Ne fonctionne pas sur Windows
+
+### MaraDns
+* **Avantages**
+1. Bonne sécurité
+2. open source
+3. facile à utiliser
+* **Inconvénients**
+1. Nécessite un redémarrage quand on fait des changements
+2. Ne fonctionne que partiellement sur Windows
+
+### Bind (9) [CHOIX]
+* **Avantages**
+1. Documentation extensive
+2. Compatible avec tous les OS
+3. Énormément utilisé
+4. Très stable
+5. Facile à implémenter
+6. Permet d'être un résolveur ou un SOA
+7. open source
+8. supporte IPV6
+9. Couvre toutes les fonctionnalités DNS basic
+* **Inconvénients**
+1. Ancien (2000)
+2. Nécessite un redémarrage après un changement de configuration
+3. Pas d'APIs
+4. Pas d'intégration CI/CD
+5. Fonctionnalités de routage de trafic pas optimal
+### NOTRE CHOIX
+Nous avons choisis d'utiliser Bind comme résolveur et SOA
+* Malgré que ce soit le plus ancien, ca reste le plus utilisé au monde à l'heure actuelle.
+* Il s'agit également du serveur que nous avons déjà configuré lors de nos séances du premier quadri.
