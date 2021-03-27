@@ -1,9 +1,7 @@
 ## Besoins techniques
-L'entreprise souhaite utiliser leur ERP Web pour la gestion des contacts clients, les commandes, les stocks et l'organisation de production. Cet outils ne peux être accessible que depuis le réseau interne.
-
 Un portail Web doit être disponible publiquement, il doit présenter les produits fourni par l'entreprise. il doit également y avoir un site de vente en ligne qui est accessible uniquement aux revendeurs B2B.
 
-Il faut donc un serveur Web capable de stocker le code source des 3 sites de l'entreprise WoodyToys(ERP, le site vitrine et le site de vente). Ce serveur doit être capable de comprendre le protocole HTTP
+Il faut un serveur Web capable de stocker le code source des 3 sites de l'entreprise WoodyToys(ERP, le site vitrine et le site de vente). Ce serveur doit être capable de comprendre le protocole HTTP
 
 ## Identification et comparaison des solutions possibles
 ## Comparatif
