@@ -39,8 +39,7 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 ## Choix, descriptif et justification de la solution
 
 ### Notre Choix
-Nous avons choisis d'utiliser Apache comme serveur Web 
-* Il s'agit également du serveur Web le plus utilisé bien que en concurrence avec Nginx
-* Nous l'avons également configurer lors des TP du Q1.
+Nous avons choisis d'utiliser Apache comme serveur Web car il est encore très utilisé a l'heure actuelle, bien qu'il soit en concurrence avec Nginx actuellement, la documentation est encore très utile. Son indépendance vis-à-vis de module complémentaire le rend plus intéressant car il faudrait alors savoir les différents modules proposés et choisir parmi ceux proposés.
+
 
 ## éléments de configuration
