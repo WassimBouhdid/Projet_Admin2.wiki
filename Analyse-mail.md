@@ -9,7 +9,6 @@ Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'a
 ## Identification et comparaison des solutions possibles
 ## descriptif des solutions
 ## comparatif
-## Choix, descriptif précis et justification de la solution
 ### [SMTP] Exim [CHOIX]
 * **Avantages**
 1. Très bonnes performances
@@ -43,6 +42,8 @@ Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'a
 * **Avantages**
 
 * **Inconvénients**
+
+## Choix, descriptif précis et justification de la solution
 
 ### Notre Choix
 Nous avons choisi comme SMTP Postfix et comme IMAP Dovecot.
