@@ -1,4 +1,8 @@
-## Mail
+## Besoin techniques
+## Identification et comparaison des solutions possibles
+## desriptif des solutions
+## comparatif
+##Choix, descriptif précis et justification de la solution
 ### [SMTP] Exim [CHOIX]
 * **Avantages**
 1. Très bonnes performances
@@ -38,3 +42,5 @@ Nous avons choisi comme SMTP Postfix et comme IMAP Dovecot.
 * Ils ont tous les 2 été présentés en classe.
 * Pour Postfix, malgré la modernité de "emix4", plus de ressources en lignes sont disponible pour postfix car beaucoup de personne l'utilisent.
 * Dovecot est relativement simple a mettre en place et fonctionne très bien.
+
+## élément de configuration
