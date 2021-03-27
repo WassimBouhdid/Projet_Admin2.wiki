@@ -9,7 +9,7 @@ Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'a
 ## Identification et comparaison des solutions possibles
 ## descriptif des solutions
 ## comparatif
-##Choix, descriptif précis et justification de la solution
+## Choix, descriptif précis et justification de la solution
 ### [SMTP] Exim [CHOIX]
 * **Avantages**
 1. Très bonnes performances
