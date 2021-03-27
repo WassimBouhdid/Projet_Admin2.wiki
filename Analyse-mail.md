@@ -1,0 +1,40 @@
+## Mail
+### [SMTP] Exim [CHOIX]
+* **Avantages**
+1. Très bonnes performances
+2. Grande documentation
+3. Le plus utilisé
+4. Supporte MySQL de base
+5. 3 systèmes de logs pour prévenir le spam
+6. open source
+* **Inconvénients**
+1. plus complexe
+
+### [SMTP] Postfix
+* **Avantages**
+1. Junk mail control
+2. support DB
+3. Bonne documentation
+4. Bonne performances
+* **Inconvénients**
+1. très complexe (surtout installer et configurer la base)
+
+### [IMAP/POP] Dovecot [CHOIX]
+* **Avantages**
+1. Documentation extensive
+2. permet d'indexer les mails
+3. Bonne compatibilité avec postfix
+
+* **Inconvénients**
+1. Pas de support pour STMPUTF8 (mais inutile dans notre cas)
+
+### [IMAP] UW IMAP
+* **Avantages**
+
+* **Inconvénients**
+
+### Notre Choix
+Nous avons choisi comme SMTP Postfix et comme IMAP Dovecot.
+* Ils ont tous les 2 été présentés en classe.
+* Pour Postfix, malgré la modernité de "emix4", plus de ressources en lignes sont disponible pour postfix car beaucoup de personne l'utilisent.
+* Dovecot est relativement simple a mettre en place et fonctionne très bien.
