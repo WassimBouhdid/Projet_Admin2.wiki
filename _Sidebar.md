@@ -14,7 +14,7 @@
 [prototype]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-prototype
 
 
-# DNS
+# Service DNS
 * [Analyse du service DNS][analyse]
 * [Installation][inst]
 * [Configuration Résolveur][confres]
@@ -30,8 +30,25 @@
 [test]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 
+# Service Web
+* [Analyse du service Web][WEB]
+* [Installation][#]
+* [Configuration][#]
+* [Troubleshooting][#]
 
-# Database
+[WEB]:
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+
+
+# Mail
+* [Plan][#]
+* [Installation][#]
+* [Configuration][#]
+* [Troubleshooting][#]
+
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+
+# Database/service interne
 * [Installation][#]
 * [Configuration][#]
 * [Maintenance][#]
@@ -44,23 +61,6 @@
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
-[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
-
-
-# Web
-* [Installation][#]
-* [Configuration][#]
-* [Troubleshooting][#]
-
-[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
-
-
-# Mail
-* [Plan][#]
-* [Installation][#]
-* [Configuration][#]
-* [Troubleshooting][#]
-
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 
