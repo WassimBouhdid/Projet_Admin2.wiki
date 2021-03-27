@@ -41,7 +41,10 @@ Welcome to the Projet_Admin2 wiki!
 3. Pas d'APIs
 4. Pas d'intégration CI/CD
 5. Fonctionnalités de routage de trafic pas optimal
-
+** NOTRE CHOIX **
+Nous avons choisis d'utiliser Bind comme résolveur et SOA
+* Malgré que ce soit le plus ancien, ca reste le plus utilisé au monde a l'heure actuelle
+* Il s'agit également du serveur que nous avons déjà configuré lors de nos séances du premier quadri.
 
 ## WEB
 ### Apache [CHOIX]
@@ -75,6 +78,10 @@ Welcome to the Projet_Admin2 wiki!
 1. documentation moyenne 
 2. problème de stabilité
 
+** Notre Choix**
+Nous avons choisis d'utiliser Apache comme serveur Web 
+* Il s'agit également du serveur Web le plus utilisé bien que en concurrence avec Nginx
+* Nous l'avons également configurer lors des TP du Q1.
  
 ## Mail
 ### [SMTP] Exim [CHOIX]
