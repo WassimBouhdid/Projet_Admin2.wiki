@@ -118,7 +118,18 @@ Nous avons choisis d'utiliser Apache comme serveur Web
 
 * **Inconvénients**
 
+### Notre Choix
+Nous avons choisi comme SMTP Postfix et comme IMAP Dovecot.
+* Ils ont tous les 2 été présentés en classe.
+* Pour Postfix, malgré la modernité de "emix4", plus de ressources en lignes sont disponible pour postfix car beaucoup de personne l'utilisent.
+* Dovecot est relativement simple a mettre en place et fonctionne très bien.
+
 ## VOIP
 
 ### Asterisk [CHOIX]
 numéro un mondial, énorme documentation, facile à implémenter, stable et rapide 
+
+###Notre Choix
+Nous avons opté pour asterisk parce qu'il regroupe SIP et RTP.
+* Nous avons facilement configurer notre service VOip grace a Asterisk.
+* nous avons démarré d'une image d'Ubuntu où on y a installé Asterisk afin d'obtenir un controle totale sur nos configurations.
