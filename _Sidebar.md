@@ -41,14 +41,17 @@
 
 
 # Mail
+* [Analyse du service Mail][Mail]
 * [Plan][#]
 * [Installation][#]
 * [Configuration][#]
 * [Troubleshooting][#]
 
+[Mail]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-mail
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
-# Database/service interne
+# Database/services internes
+* [Analyse des services internes][SI]
 * [Installation][#]
 * [Configuration][#]
 * [Maintenance][#]
@@ -56,6 +59,7 @@
 * [Troubleshooting][#]
 * [Security][#]
 
+[SI]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-des-services-internes
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
@@ -65,12 +69,18 @@
 
 
 # VOIP
+* [Analyse du service VOIP][VOIP]
 * [Installation][#]
 * [Configuration][#]
 * [Troubleshooting][#]
 
+[VOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-VOIP
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
+# Prototype
+* [Analyse du prototype][Proto]
+
+[Proto]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-gestion-du-proto
 
 # Firewall
 * [Installation][#]
