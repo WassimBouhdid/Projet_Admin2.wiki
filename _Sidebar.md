@@ -15,12 +15,14 @@
 
 
 # DNS
+* [Analyse du service DNS][analyse]
 * [Installation][inst]
 * [Configuration Résolveur][confres]
 * [Configuration SOA (interne)][soaINTERN]
 * [Configuration SOA (externe)][soaEXTERN]
 * [Troubleshooting][test]
 
+[analyse]
 [inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Installation-DNS
 [confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
