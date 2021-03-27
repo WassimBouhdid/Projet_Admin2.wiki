@@ -1,4 +1,4 @@
-## Besoin techniques
+## Besoins techniques
 L'entreprise utilise un outil ERP Web pour la gestion des contacts clients, les commandes, les stocks et l'organisation de production. Cet outils ne peux être accessible que depuis le réseau interne.
 
 Un portail Web doit être disponible publiquement, il doit présenter les produits fourni par l'entreprise. il doit également y avoir un site de vente en ligne qui est accessible uniquement aux revendeurs B2B.
