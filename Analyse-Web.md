@@ -1,7 +1,6 @@
 ## Besoins techniques
-Un portail Web doit être disponible publiquement, il doit présenter les produits fourni par l'entreprise. il doit également y avoir un site de vente en ligne qui est accessible uniquement aux revendeurs B2B.
-
-Il faut un serveur Web capable de stocker le code source des 3 sites de l'entreprise WoodyToys(ERP, le site vitrine et le site de vente). Ce serveur doit être capable de comprendre le protocole HTTP
+Il faut un serveur Web capable de stocker le code source des 3 sites de l'entreprise WoodyToys(ERP, le site vitrine et le site de vente). Ce serveur doit être capable de comprendre le protocole HTTP.
+le portail doit être accessible publiquement ainsi que le site de vente. alors que l'ERP aura besoin d'une création d'accès liste car il ne peux être accessible que dans le réseau interne
 
 ## Identification et comparaison des solutions possibles
 ## Comparatif
