@@ -5,7 +5,7 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 
 ## Identification et comparaison des solutions possibles
 ## Comparatif
-
+# Apache
 * **Avantages**
 1. gratuit et open-source
 2. très puissant 
@@ -15,7 +15,7 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 1. gestion des requêtes sur base de processus : 1 thread par requête  
 2. grosse utilisation des ressources système 
 
-### Nginx [CHOIX]
+# Nginx [CHOIX]
 * **Avantages**
 1. gratuit et open-source
 2. faible utilisation des ressource système (ram/cpu)
@@ -27,7 +27,7 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 * **Inconvénients**
 1. nécessite des modules supplémentaires pour certaines fonctionnalités plus complexes
 
-### Lighttpd
+# Lighttpd
 * **avantages ** *
 1. gratuit et open-source
 2. très simple  à  configurer  pour  des pages statique
