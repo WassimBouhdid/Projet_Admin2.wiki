@@ -36,7 +36,7 @@
 * [Configuration][#]
 * [Troubleshooting][#]
 
-[WEB]:
+[WEB]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-Web
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 
