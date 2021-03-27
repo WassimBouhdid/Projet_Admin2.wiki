@@ -1,4 +1,3 @@
-## WEB
 ## Besoin techniques
 L'entreprise utilise un outil ERP Web pour la gestion des contacts clients, les commandes, les stocks et l'organisation de production. Cet outils ne peux être accessible que depuis le réseau interne.
 
