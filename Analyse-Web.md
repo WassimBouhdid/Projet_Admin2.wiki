@@ -6,8 +6,6 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 ## Identification et comparaison des solutions possibles
 ## Comparatif
 
-## Choix, descriptif et justification de la solution
-### Apache [CHOIX]
 * **Avantages**
 1. gratuit et open-source
 2. très puissant 
@@ -37,6 +35,8 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 * ** Inconvénients ** *
 1. documentation moyenne 
 2. problème de stabilité
+
+## Choix, descriptif et justification de la solution
 
 ### Notre Choix
 Nous avons choisis d'utiliser Apache comme serveur Web 
