@@ -2,6 +2,7 @@
 L'entreprise souhaite utiliser leur ERP Web pour la gestion des contacts clients, les commandes, les stocks et l'organisation de production. Cet outils ne peux être accessible que depuis le réseau interne.
 
 Un portail Web doit être disponible publiquement, il doit présenter les produits fourni par l'entreprise. il doit également y avoir un site de vente en ligne qui est accessible uniquement aux revendeurs B2B.
+Il faut donc un serveur Web capable d'héberger les différentes pages des différents site. Il doit aussi contenir le client ERP de l'entreprise. Ce serveur doit etre capable de comprendre le protocole HTTP
 
 ## Identification et comparaison des solutions possibles
 ## Comparatif
