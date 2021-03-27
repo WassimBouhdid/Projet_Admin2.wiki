@@ -1,14 +1,14 @@
 ## WEB
-#### Besoin techniques
+### Besoin techniques
 L'entreprise utilise un outil ERP Web pour la gestion des contacts clients, les commandes, les stocks et l'organisation de production. Cet outils ne peux être accessible que depuis le réseau interne.
 
 Un portail Web doit être disponible publiquement, il doit présenter les produits fourni par l'entreprise. il doit également y avoir un site de vente en ligne qui est accessible uniquement aux revendeurs B2B.
 
-#### Identification et comparaison des solutions possibles
-#### Comparatif
+### Identification et comparaison des solutions possibles
+### Comparatif
 
-#### Choix, descriptif et justification de la solution
-### Apache [CHOIX]
+### Choix, descriptif et justification de la solution
+## Apache [CHOIX]
 * **Avantages**
 1. gratuit et open-source
 2. très puissant 
@@ -18,7 +18,7 @@ Un portail Web doit être disponible publiquement, il doit présenter les produi
 1. gestion des requêtes sur base de processus : 1 thread par requête  
 2. grosse utilisation des ressources système 
 
-### Nginx [CHOIX]
+## Nginx [CHOIX]
 * **Avantages**
 1. gratuit et open-source
 2. faible utilisation des ressource système (ram/cpu)
@@ -30,7 +30,7 @@ Un portail Web doit être disponible publiquement, il doit présenter les produi
 * **Inconvénients**
 1. nécessite des modules supplémentaires pour certaines fonctionnalités plus complexes
 
-### Lighttpd
+## Lighttpd
 * **avantages ** *
 1. gratuit et open-source
 2. très simple  à  configurer  pour  des pages statique
@@ -39,9 +39,9 @@ Un portail Web doit être disponible publiquement, il doit présenter les produi
 1. documentation moyenne 
 2. problème de stabilité
 
-### Notre Choix
+## Notre Choix
 Nous avons choisis d'utiliser Apache comme serveur Web 
 * Il s'agit également du serveur Web le plus utilisé bien que en concurrence avec Nginx
 * Nous l'avons également configurer lors des TP du Q1.
 
-#### 2lement de config
+### 2lement de config
