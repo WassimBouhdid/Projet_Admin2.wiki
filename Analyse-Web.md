@@ -1,7 +1,7 @@
 ## Besoins techniques
 Il faut un serveur Web capable de stocker le code source des 3 sites de l'entreprise WoodyToys(ERP, le site vitrine et le site de vente). Ce serveur doit être capable de comprendre le protocole HTTP.
 
-Le portail doit être accessible publiquement ainsi que le site de vente. alors que l'ERP aura besoin d'une création d'accès liste car il ne peux être accessible que dans le réseau interne
+Le portail ainsi que le site de vente doit être accessible publiquement. Alors que l'ERP aura besoin d'une création d'accès liste car il ne peux être accessible que dans le réseau interne.
 
 ## Identification et comparaison des solutions possibles
 ## Comparatif
