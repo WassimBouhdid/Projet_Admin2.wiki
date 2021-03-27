@@ -15,7 +15,7 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 1. gestion des requêtes sur base de processus : 1 thread par requête  
 2. grosse utilisation des ressources système 
 
-###  Nginx [CHOIX]
+###  Nginx 
 * **Avantages**
 1. gratuit et open-source
 2. faible utilisation des ressource système (ram/cpu)
