@@ -22,7 +22,7 @@
 * [Configuration SOA (externe)][soaEXTERN]
 * [Troubleshooting][test]
 
-[analyse]
+[analyse]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-DNS
 [inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Installation-DNS
 [confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
