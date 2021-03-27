@@ -1,6 +1,13 @@
 ## Besoin techniques
+L'entreprise dois avoir 3 types d'adresse mails:
+1. un adresse mail pour chacun de ses employés
+2. une adresse mail de contact qui est automatiquement redirigée vers l'adresse mail de la secrétaire
+3. une adresse mail commerciale redirigée vers les commerciaux
+
+Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'aide d'un client mail classique peux importe ou ils se trouvent. que ce soit a domicile, en déplacement ou au travail.
+
 ## Identification et comparaison des solutions possibles
-## desriptif des solutions
+## descriptif des solutions
 ## comparatif
 ##Choix, descriptif précis et justification de la solution
 ### [SMTP] Exim [CHOIX]
