@@ -1,0 +1,36 @@
+## WEB
+### Apache [CHOIX]
+* **Avantages**
+1. gratuit et open-source
+2. très puissant 
+3. facilement configurable même pour des configuration complexe
+4. très bonne documentation
+* **Inconvénients**
+1. gestion des requêtes sur base de processus : 1 thread par requête  
+2. grosse utilisation des ressources système 
+
+### Nginx [CHOIX]
+* **Avantages**
+1. gratuit et open-source
+2. faible utilisation des ressource système (ram/cpu)
+3. facilement configurable
+4. rapide et évolutif
+5. cache et load-balancing
+6. gestion des requêtes sur base d’événements 
+7. bonne documentation
+* **Inconvénients**
+1. nécessite des modules supplémentaires pour certaines fonctionnalités plus complexes
+
+### Lighttpd
+* **avantages ** *
+1. gratuit et open-source
+2. très simple  à  configurer  pour  des pages statique
+3. rapide et évolutif
+* ** Inconvénients ** *
+1. documentation moyenne 
+2. problème de stabilité
+
+### Notre Choix
+Nous avons choisis d'utiliser Apache comme serveur Web 
+* Il s'agit également du serveur Web le plus utilisé bien que en concurrence avec Nginx
+* Nous l'avons également configurer lors des TP du Q1.
