@@ -46,7 +46,7 @@ Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'a
 ## Choix, descriptif précis et justification de la solution
 
 ### Notre Choix
-Nous avons choisi comme SMTP Postfix et comme IMAP Dovecot.
+Nous avons choisi comme SMTP Postfix et comme IMAP Dovecot. Concernant Postfix, nous le choisissons au lieu d'emix4 parce que plus de ressources sont disponible en ligne pour Postfix étant donné que beaucoup de personne l'utilise. Par rapport a Dovecot, il s'agit d'un service facile a mettre en place et qui fonctionne ptrès bien.
 * Ils ont tous les 2 été présentés en classe.
 * Pour Postfix, malgré la modernité de "emix4", plus de ressources en lignes sont disponible pour postfix car beaucoup de personne l'utilisent.
 * Dovecot est relativement simple a mettre en place et fonctionne très bien.
