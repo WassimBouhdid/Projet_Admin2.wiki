@@ -36,6 +36,14 @@ Le portail ainsi que le site de vente doit être accessible publiquement. Alors 
 1. documentation moyenne 
 2. problème de stabilité
 
+### sources
+
+* Nginx vs Apache: Web Server Showdown, Kinsta (Tonino Jankov, Janvier 28, 2021)
+https://kinsta.com/blog/nginx-vs-apache/
+
+* Best Open Source Web Servers for Linux, Linushint (Nucuta - 2019)
+https://linuxhint.com/best_open_source_web_servers_linux/
+
 ## Choix, descriptif et justification de la solution
 
 ### Notre Choix
