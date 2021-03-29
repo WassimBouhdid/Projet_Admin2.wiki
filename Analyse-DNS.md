@@ -1,8 +1,10 @@
 Welcome to the Projet_Admin2 wiki!
 
-# Analyse des divers services:
+# Analyse du services DNS:
 
-## DNS
+## Besoins techniques
+
+## Identification et comparaison des solutions possibles
 
 ### Dnsmasq
 * **Avantages**
@@ -41,7 +43,18 @@ Welcome to the Projet_Admin2 wiki!
 3. Pas d'APIs
 4. Pas d'intégration CI/CD
 5. Fonctionnalités de routage de trafic pas optimal
+
+### sources
+
+
+
+## Choix, descriptif et justification de la solution
+
 ### NOTRE CHOIX
 Nous avons choisis d'utiliser Bind comme résolveur et SOA
 * Malgré que ce soit le plus ancien, ca reste le plus utilisé au monde à l'heure actuelle. Le fait qu'il soit plus ancien veut aussi dire que les forums ainsi que la documentation est plus extensive.
 * Il s'agit également du serveur que nous avons déjà configuré lors de nos séances du premier quadri.
+
+
+
+## éléments de configuration
