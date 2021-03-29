@@ -46,12 +46,20 @@ Welcome to the Projet_Admin2 wiki!
 
 ### sources
 
+* BIND DNS: Pros, Cons and Alternatives, NS1 
+https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
+* How OpenDNS, PowerDNS and MaraDNS remained unaffected by the DNS cache poisoning vulnerability , Zdnet (Dancho Danchev - 25 Juillet 2008) https://www.zdnet.com/article/how-opendns-powerdns-and-maradns-remained-unaffected-by-the-dns-cache-poisoning-vulnerability/
+
+* Comparison of DNS server software (Wikipédia - 15 Mai 2021) 
+https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
 
 ## Choix, descriptif et justification de la solution
 
 ### NOTRE CHOIX
+
 Nous avons choisis d'utiliser Bind comme résolveur et SOA
+
 * Malgré que ce soit le plus ancien, ca reste le plus utilisé au monde à l'heure actuelle. Le fait qu'il soit plus ancien veut aussi dire que les forums ainsi que la documentation est plus extensive.
 * Il s'agit également du serveur que nous avons déjà configuré lors de nos séances du premier quadri.
 
