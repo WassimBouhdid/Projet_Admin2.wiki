@@ -3,6 +3,7 @@ Welcome to the Projet_Admin2 wiki!
 # Analyse du services DNS:
 
 ## Besoins techniques
+Il faut une solution permettant à chaque poste de l'entreprise 
 
 ## Identification et comparaison des solutions possibles
 
