@@ -9,7 +9,7 @@ Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'a
 ## Identification et comparaison des solutions possibles
 ## descriptif des solutions
 ## comparatif
-### [SMTP] Exim [CHOIX]
+### [SMTP] Exim 
 * **Avantages**
 1. Très bonnes performances
 2. Grande documentation
@@ -20,7 +20,7 @@ Les employé doivent pouvoir consulter leurs mails ainsi que d'en envoyé à l'a
 * **Inconvénients**
 1. plus complexe
 
-### [SMTP] Postfix
+### [SMTP] Postfix [CHOIX]
 * **Avantages**
 1. Junk mail control
 2. support DB
