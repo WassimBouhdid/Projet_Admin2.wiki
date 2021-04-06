@@ -1,3 +1,5 @@
-commande à taper:
+docker build ./
 
-sudo apt-get install bind9 bind9-doc bind9utils
+docker run -d imageID
+
+docker exec-u 0 -it mycontainer bash
