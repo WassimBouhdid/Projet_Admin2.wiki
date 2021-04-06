@@ -32,3 +32,6 @@ https://www.linuxbabe.com/mail-server/debian-10-buster-iredmail-email-server
 
 * Install a Complete Mail Server with Postfix and Webmail in Debian 9, techmint(Matei Cezar - October 10, 2017)
 https://www.tecmint.com/install-postfix-mail-server-with-webmail-in-debian/
+
+## VOIP
+* asterisk config ubuntu https://doc.ubuntu-fr.org/asterisk
