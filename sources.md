@@ -1,3 +1,10 @@
+## Docker:
+* how to name images 
+https://stackoverflow.com/questions/38986057/how-to-set-image-name-in-dockerfile
+
+* how to install important things on alpine
+https://platformengineer.com/install-vi-bash-curl-on-alpine-linux/
+
 ## DNS:
 * Comparison of DNS server software (Wikipédia - 15 Mai 2021) 
 https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software
@@ -7,6 +14,9 @@ https://www.zdnet.com/article/how-opendns-powerdns-and-maradns-remained-unaffect
 
 * BIND DNS: Pros, Cons and Alternatives, NS1
 https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
+
+* How to configure bind9 DNS
+https://www.digitalocean.com/community/tutorials/how-to-configure-bind-as-a-private-network-dns-server-on-ubuntu-18-04
 
 ## WEB:
 
