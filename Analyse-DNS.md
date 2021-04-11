@@ -67,3 +67,7 @@ Nous avons choisis d'utiliser Bind comme résolveur et SOA
 
 
 ## éléments de configuration
+
+* faire un `docker pull resystit/bind9` afin d'obtenir l'image
+* ensuite il faut faire tourner le contenaire avec un `docker run`
+* finalement il faut rentrer dans le contenaire et cree la configuration dans `/etc/bind/named.conf`
