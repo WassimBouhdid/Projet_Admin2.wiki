@@ -71,7 +71,9 @@ zone "127.in-addr.arpa" IN {
 	file "pri/127.zone";
 	allow-update { none; };
 	notify no;
-};```
+};
+
+```
 
 
 ### Lancement du service bin9 en tant que resolveur
