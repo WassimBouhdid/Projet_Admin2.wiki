@@ -2,7 +2,7 @@
 `/etc/bind/named.conf`
 
 voici notre fichier:
-`options {
+```options {
 	directory "/var/bind";
 
 	// Specify a list of CIDR masks which should be allowed to issue recursive
@@ -71,7 +71,7 @@ zone "127.in-addr.arpa" IN {
 	file "pri/127.zone";
 	allow-update { none; };
 	notify no;
-};`
+};```
 
 
 ### Lancement du service bin9 en tant que resolveur
