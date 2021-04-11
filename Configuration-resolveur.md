@@ -3,9 +3,9 @@
 
 voici notre fichier:
 `options {
-	directory "/var/bind";
+	directory "/var/bind";`
 
-	// Specify a list of CIDR masks which should be allowed to issue recursive
+`	// Specify a list of CIDR masks which should be allowed to issue recursive
 	// queries to the DNS server. Do NOT specify 0.0.0.0/0 here; see above.
 	// Allow recursion only in the intranet zone ( all internal spaces and servers)
         allow-recursion { 
