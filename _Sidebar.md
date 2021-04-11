@@ -22,7 +22,7 @@
 
 [analyse]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-DNS
 [inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Installation-DNS
-[confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Configuration-resolveur
 [soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaEXTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [test]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
