@@ -7,4 +7,4 @@
 ## semaine du 10 mai
 * sécurisation le web Public et la VoIP
 ## semaine du 17 mai
-* passage des étoiles manquantes
+* passage des étoiles manquantes sur TLCA
