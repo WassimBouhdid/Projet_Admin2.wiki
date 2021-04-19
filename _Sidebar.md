@@ -104,6 +104,8 @@
 [sources]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/sources
 
 # Plan de travail personnel
-* [plan de travail de Simon][plan de travail Simon]
+* [plan de travail de Simon][plan Simon]
+* [plan de travail de Morgan[plan Morgan]
+*[plan de travail de Wassim][plan Wassim
 
-[plan de travail Simon]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/plan-de-travail-Simon
+[plan Simon]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/plan-de-travail-Simon
