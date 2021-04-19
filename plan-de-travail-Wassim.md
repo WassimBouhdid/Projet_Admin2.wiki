@@ -1,8 +1,8 @@
 Semaine 19/4 – 25/4 :
-Analyse services internes
+Analyse services internes et proto
 
 Semaine 26/4 – 2/5 :
-Début de la configuration du service Voip
+configuration du service Voip
 
 Semaine 3/4 – 9/5 :
 Début de la configuration des services interne
