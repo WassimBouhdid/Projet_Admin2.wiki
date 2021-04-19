@@ -1,7 +1,13 @@
 # Home
 * [Problèmes rencontrés][problem]
+* [plan de travail de Simon][plan Simon]
+* [plan de travail de Morgan[plan Morgan]
+* [plan de travail de Wassim][plan Wassim
 
 [problem]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Probl%C3%A8mes-rencontr%C3%A9es
+[plan Simon]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/plan-de-travail-Simon
+[plan Morgan]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/plan-de-travail-Morgan
+[plan Wassim]:
 
 
 # Schéma
@@ -103,11 +109,3 @@
 
 [sources]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/sources
 
-# Plan de travail personnel
-* [plan de travail de Simon][plan Simon]
-* [plan de travail de Morgan[plan Morgan]
-*[plan de travail de Wassim][plan Wassim
-
-[plan Simon]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/plan-de-travail-Simon
-[plan Morgan]:
-[plan Wassim]:
