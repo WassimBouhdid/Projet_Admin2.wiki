@@ -5,6 +5,6 @@
 ## semaine du 3 mai
 * passage d'une ou 2 étoiles sur TLCA
 ## semaine du 10 mai
-* sécurisation le web Public et la VoIP
+* sécurisation du web Public et de la VoIP
 ## semaine du 17 mai
 * passage des étoiles manquantes sur TLCA
