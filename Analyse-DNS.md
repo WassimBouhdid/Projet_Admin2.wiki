@@ -27,7 +27,7 @@ Il faut une solution permettant à chaque poste de l'entreprise
 1. Nécessite un redémarrage quand on fait des changements
 2. Ne fonctionne que partiellement sur Windows
 
-### Bind (9) [CHOIX]
+### Bind (9) 
 * **Avantages**
 1. Documentation extensive
 2. Compatible avec tous les OS
