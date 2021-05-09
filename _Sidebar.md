@@ -95,7 +95,7 @@
 
 
 # Rapports
-* [Rapport Client][#]
+* [Rapport Client][repartation]
 * [Rapport Technique][#]
 * [Analyse de sécurité][#]
 
@@ -108,4 +108,4 @@
 * [Sources][sources]
 
 [sources]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/sources
-
+[repartation]: https://docs.google.com/spreadsheets/d/1sKPDWzb2YGPPc3t_nViwhy3jG5QtjGaptEzbiSdrsEE/edit#gid=1720253515
