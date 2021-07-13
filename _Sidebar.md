@@ -24,14 +24,14 @@
 * [Configuration Résolveur][confres]
 * [Configuration SOA (interne)][soaINTERN]
 * [Configuration SOA (externe)][soaEXTERN]
-* [Troubleshooting][test]
+* [Troubleshooting][troubleDNS]
 
 [analyse]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-DNS
 [inst]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Installation-DNS
 [confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Configuration-resolveur
 [soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaEXTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
-[test]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[troubleDNS]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 
 # Service Web
