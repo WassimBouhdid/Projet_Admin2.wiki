@@ -31,7 +31,7 @@
 [confres]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Configuration-resolveur
 [soaINTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 [soaEXTERN]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
-[troubleDNS]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
+[troubleDNS]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Troubleshooting-DNS
 
 
 # Service Web
