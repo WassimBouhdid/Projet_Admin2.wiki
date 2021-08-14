@@ -1,0 +1,1 @@
+liens utiles https://leblogdolivyeahh.wordpress.com/2020/08/12/debian-10-voip-voix-sur-ip-partie-2-configuration-et-tests/
