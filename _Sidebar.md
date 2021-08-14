@@ -75,10 +75,11 @@
 # VOIP
 * [Analyse du service VOIP][VOIP]
 * [Installation][#]
-* [Configuration][#]
+* [Configuration][confVOIP]
 * [Troubleshooting][#]
 
 [VOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-VOIP
+[confVOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Configuration-du-serveur-ASTERISK
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 # Prototype
