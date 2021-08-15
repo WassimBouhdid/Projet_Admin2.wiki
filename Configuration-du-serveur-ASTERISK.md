@@ -1,4 +1,4 @@
-```
+```shell
 ; Note: Please read the security documentation for Asterisk in order to
 ;       understand the risks of installing Asterisk with the sample
 ;       configuration. If your Asterisk is installed on a public
