@@ -150,3 +150,15 @@ il faut donc configurer le user comme etant dynamic et non static
 - Le debug est maintenant terminer et la configuration est valider pour la connection
 >[Aug 17 09:11:33] NOTICE[69]: chan_sip.c:24888 handle_response_peerpoke: Peer '300' is now Reachable. (35ms / 2000ms)
 ![](https://github.com/WassimBouhdid/Projet_Admin2/blob/main/img/Screenshot%202021-08-17%20111603.png)
+
+## Problems with calls
+### call drops after 5 seconds
+```
+[Aug 17 09:34:37] WARNING[68]: chan_sip.c:4119 retrans_pkt: Retransmission timeout reached on transmission o9v5Dn2sRhhnXmGhCQhMtg.. for seqno 2 (Critical Response) -- See https://wiki.asterisk.org/wiki/display/AST/SIP+Retransmissions
+Packet timed out after 6400ms with no response
+[Aug 17 09:34:37] WARNING[68]: chan_sip.c:4143 retrans_pkt: Hanging up call o9v5Dn2sRhhnXmGhCQhMtg.. - no reply to our critical packet (see https://wiki.asterisk.org/wiki/display/AST/SIP+Retransmissions).
+[Aug 17 09:34:51] WARNING[68]: chan_sip.c:4119 retrans_pkt: Retransmission timeout reached on transmission 6lKcBDlGohhBUp65BGurTw.. for seqno 2 (Critical Response) -- See https://wiki.asterisk.org/wiki/display/AST/SIP+Retransmissions
+Packet timed out after 6400ms with no response
+[Aug 17 09:34:51] WARNING[68]: chan_sip.c:4143 retrans_pkt: Hanging up call 6lKcBDlGohhBUp65BGurTw.. - no reply to our critical packet (see https://wiki.asterisk.org/wiki/display/AST/SIP+Retransmissions).
+```
+
