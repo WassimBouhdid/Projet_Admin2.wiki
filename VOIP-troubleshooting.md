@@ -137,3 +137,12 @@
 >[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '300' lacks type
 
 J'avais mis le `type` dans les parametres generaux cependants il semble que asterisk n'apprecie pas cela. je vais donc attribuer le `type` a chaque user configuration
+
+apres avoir changer le type un autre message aparait
+```
+[Aug 17 09:08:24] ERROR[67]: chan_sip.c:17912 register_verify: Peer '300' is trying to register, but not configured as host=dynamic
+[Aug 17 09:08:24] NOTICE[67]: chan_sip.c:28938 handle_request_register: Registration from '<sip:300@sip.l2-6.ephec-ti.be;transport=UDP>' failed for '95.182.241.135:35930' - Peer is not supposed to register
+[Aug 17 09:08:24] ERROR[67]: chan_sip.c:17912 register_verify: Peer '300' is trying to register, but not configured as host=dynamic
+[Aug 17 09:08:24] NOTICE[67]: chan_sip.c:28938 handle_request_register: Registration from '<sip:300@sip.l2-6.ephec-ti.be;transport=UDP>' failed for '95.182.241.135:35930' - Peer is not supposed to register
+```
+il faut donc configurer le user comme etant dynamic et non static
