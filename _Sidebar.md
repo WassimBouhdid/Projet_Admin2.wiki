@@ -17,6 +17,16 @@
 [link]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-logique
 [prototype]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/Schema-prototype
 
+# VOIP
+* [Analyse du service VOIP][VOIP]
+* [Installation][#]
+* [Configuration][confVOIP]
+* [Troubleshooting][debugVOIP]
+
+[VOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-VOIP
+[confVOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Configuration-du-serveur-ASTERISK
+[debugVOIP]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/VOIP-troubleshooting
+[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 # Service DNS
 * [Analyse du service DNS][analyse]
@@ -72,16 +82,7 @@
 [#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 
-# VOIP
-* [Analyse du service VOIP][VOIP]
-* [Installation][#]
-* [Configuration][confVOIP]
-* [Troubleshooting][debugVOIP]
 
-[VOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Analyse-VOIP
-[confVOIP]:https://github.com/WassimBouhdid/Projet_Admin2/wiki/Configuration-du-serveur-ASTERISK
-[debugVOIP]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/VOIP-troubleshooting
-[#]: https://github.com/WassimBouhdid/Projet_Admin2/wiki/
 
 # Prototype
 * [Analyse du prototype][Proto]
