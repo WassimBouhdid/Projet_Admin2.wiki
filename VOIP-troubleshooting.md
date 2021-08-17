@@ -149,3 +149,4 @@ il faut donc configurer le user comme etant dynamic et non static
 
 - Le debug est maintenant terminer et la configuration est valider pour la connection
 >[Aug 17 09:11:33] NOTICE[69]: chan_sip.c:24888 handle_response_peerpoke: Peer '300' is now Reachable. (35ms / 2000ms)
+![](https://github.com/WassimBouhdid/Projet_Admin2/blob/main/img/Screenshot%202021-08-17%20111603.png)
