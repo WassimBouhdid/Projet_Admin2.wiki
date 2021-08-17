@@ -124,6 +124,7 @@
 [Aug 17 08:34:56] ERROR[1] loader.c: chan_unistim declined to load.
 [Aug 17 08:34:56] ERROR[1] loader.c: res_hep_rtcp declined to load.
 [Aug 17 08:34:56] ERROR[1] loader.c: res_hep_pjsip declined to load.
+</summary>
 </details>
 
 - Ces lignes sont particulierement interressante
