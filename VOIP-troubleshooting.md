@@ -6,8 +6,8 @@
 ### how to resolve
 1. look at logs
 - messages.log
-```bash overflow-x: scroll
-[Aug 17 08:34:55] Asterisk 16.2.1~dfsg-1+deb10u2 built by nobody @ buildd.debian.org on a unknown running Linux on 2020-08-26 22:53:40 UTC
+<details> 
+  <summary>[Aug 17 08:34:55] Asterisk 16.2.1~dfsg-1+deb10u2 built by nobody @ buildd.debian.org on a unknown running Linux on 2020-08-26 22:53:40 UTC
 [Aug 17 08:34:55] NOTICE[1] loader.c: 329 modules will be loaded.
 [Aug 17 08:34:56] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
 [Aug 17 08:34:56] ERROR[1] res_config_ldap.c: No directory URL or host found.
@@ -124,13 +124,13 @@
 [Aug 17 08:34:56] ERROR[1] loader.c: chan_unistim declined to load.
 [Aug 17 08:34:56] ERROR[1] loader.c: res_hep_rtcp declined to load.
 [Aug 17 08:34:56] ERROR[1] loader.c: res_hep_pjsip declined to load.
-```
+</details>
 
 - Ces lignes sont particulierement interressante
-```bash
-[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '1' lacks type
-[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '100' lacks type
-[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '200' lacks type
-[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '300' lacks type
-```
+
+>[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '1' lacks type
+>[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '100' lacks type
+>[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '200' lacks type
+>[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '300' lacks type
+
 J'avais mis le `type` dans les parametres generaux cependants il semble que asterisk n'apprecie pas cela. je vais donc attribuer le `type` a chaque user configuration
