@@ -125,3 +125,12 @@
 [Aug 17 08:34:56] ERROR[1] loader.c: res_hep_rtcp declined to load.
 [Aug 17 08:34:56] ERROR[1] loader.c: res_hep_pjsip declined to load.
 ```
+
+- Ces lignes sont particulierement interressante
+```bash
+[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '1' lacks type
+[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '100' lacks type
+[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '200' lacks type
+[Aug 17 08:34:56] WARNING[1] chan_sip.c: Section '300' lacks type
+```
+J'avais mis le `type` dans les parametres generaux cependants il semble que asterisk n'apprecie pas cela. je vais donc attribuer le `type` a chaque user configuration
