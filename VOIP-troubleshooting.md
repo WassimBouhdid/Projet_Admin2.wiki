@@ -146,3 +146,6 @@ apres avoir changer le type un autre message aparait
 [Aug 17 09:08:24] NOTICE[67]: chan_sip.c:28938 handle_request_register: Registration from '<sip:300@sip.l2-6.ephec-ti.be;transport=UDP>' failed for '95.182.241.135:35930' - Peer is not supposed to register
 ```
 il faut donc configurer le user comme etant dynamic et non static
+
+- Le debug est maintenant terminer et la configuration est valider pour la connection
+>[Aug 17 09:11:33] NOTICE[69]: chan_sip.c:24888 handle_response_peerpoke: Peer '300' is now Reachable. (35ms / 2000ms)
